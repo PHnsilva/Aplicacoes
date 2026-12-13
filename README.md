@@ -1,3 +1,4 @@
+<!-- repoatlas:generated-collection:start -->
 # 🧩 Aplicações
 
 Projetos públicos organizados por finalidade e participação.
@@ -43,3 +44,4 @@ Modelagem UML de competições, inscrições, locais e resultados olímpicos.
 ### 💸 [Payday](https://github.com/PHnsilva/Payday) [![PHnsilva/Payday](https://img.shields.io/badge/GitHub-PHnsilva%2FPayday-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/Payday) · 👤 Individual
 
 Aplicação local para consultar dados PicPay e acompanhar o fluxo financeiro.
+<!-- repoatlas:generated-collection:end -->
