@@ -1,7 +1,5 @@
 # 🧩 Aplicações
 
-*👥 indica projeto desenvolvido em equipe; 🔒 indica repositório privado com acesso restrito.*
-
 ## 🌐 Produtos digitais
 
 ### 📅 [CalendarMate](https://github.com/PHnsilva/CalendarMate) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/CalendarMate)
@@ -43,18 +41,6 @@ Sistema acadêmico de locadora com painel MVC, API REST e gestão de veículos e
 
 Modelagem UML de competições, inscrições, locais e resultados olímpicos.
 
-
-### 🧠 PsiHub · [plf-es-2026-2-ti5-0492100-psihub](https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2026-2-ti5-0492100-psihub) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2026-2-ti5-0492100-psihub) · 👥 Em equipe · 🔒 Privado
-
-Plataforma web e mobile de presença profissional e agendamento para psicólogos.
-
-### 🏥 APAC Feminina · [apac-feminina](https://github.com/agencia-experimental-de-software/apac-feminina) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/agencia-experimental-de-software/apac-feminina) · 👥 Em equipe · 🔒 Privado
-
-Sistema de apoio à gestão de medicamentos e acompanhamento clínico.
-
-### 🚘 Painel EVC · [plf-es-2026-1-ti4-1254100-painel-evc](https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2026-1-ti4-1254100-painel-evc) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2026-1-ti4-1254100-painel-evc) · 👥 Em equipe · 🔒 Privado
-
-Sistema web de gestão de vistorias veiculares, agenda e atendimento.
 
 ## 💰 Finanças pessoais
 
