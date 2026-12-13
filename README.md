@@ -35,10 +35,6 @@ API acadêmica de cadastro de usuários com ASP.NET Core e MongoDB.
 
 Modelagem acadêmica de uma plataforma de contratação e agendamento de serviços locais.
 
-### 🚗 [tads-2026-1-tp1-PHnsilva](https://github.com/RM-Classroom/tads-2026-1-tp1-PHnsilva) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RM-Classroom/tads-2026-1-tp1-PHnsilva) · 👤 Individual
-
-Sistema acadêmico de locadora com painel MVC, API REST e gestão de veículos e aluguéis.
-
 ### 📐 [sistema-gestao-olimpiadas](https://github.com/GpNonato/sistema-gestao-olimpiadas) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/GpNonato/sistema-gestao-olimpiadas) · 👥 Em equipe
 
 Modelagem UML de competições, inscrições, locais e resultados olímpicos.
